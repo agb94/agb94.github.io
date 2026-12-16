@@ -17,8 +17,8 @@
              github
              website
              cv
-             cvdate
            }
+           announcement
          }
        }
      }
@@ -29,6 +29,14 @@
  
    return (
      <div className="info">
+       <blockquote className="announcement">{data.site.siteMetadata.announcement}</blockquote>
+       
+       {author?.website && (
+          <p className="item">
+            <i className="fa fa-house-user"></i> Research Website: <a href={author.website}>{author.website}</a>
+         </p>
+       )}
+
        <p className="item">
          <i className="fa fa-envelope"></i> Email: <a href={`mailto:${author.email}`}>{author.email}</a>
        </p>
@@ -41,17 +49,9 @@
 
        {author?.cv && (
           <p className="item">
-          <i className="fa fa-file-pdf"></i> CV: <a href={author.cv}>Download</a> (Last updated on {author.cvdate})
+          <i className="fa fa-file-pdf"></i> CV: <a href={author.cv}>Download</a>
           </p>
        )}
-
-
-       {author?.website && (
-          <p className="item">
-            <i className="fa fa-house-user"></i> Research Website: <a href={author.website}>{author.website}</a>
-         </p>
-       )}
-
 
      </div>
    )

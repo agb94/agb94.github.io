@@ -262,6 +262,8 @@ a:focus {
 .post-list-item {
   margin-bottom: var(--spacing-8);
   margin-top: var(--spacing-8);
+  padding-left: var(--spacing-4);
+  border-left: var(--color-primary) 5px double;
 }
 
 .post-list-item p {
@@ -269,7 +271,7 @@ a:focus {
 }
 
 .post-list-item h2 {
-  font-size: var(--fontSize-4);
+  font-size: var(--fontSize-2);
   color: var(--color-primary);
   margin-bottom: var(--spacing-2);
   margin-top: var(--spacing-0);
@@ -288,12 +290,12 @@ a:focus {
 
 .bio {
   display: flex;
-  margin-bottom: var(--spacing-16);
+  margin-bottom: var(--spacing-2);
 }
 
 .bio p {
   margin-bottom: var(--spacing-0);
-  font-size: var(--fontSize-2);
+  font-size: var(--fontSize-1);
 }
 
 .bio-avatar {
@@ -305,6 +307,11 @@ a:focus {
 
 .info {
   margin-bottom: var(--spacing-16);
+}
+
+.info .announcement{
+    margin-bottom: var(--spacing-10);
+    /* display: block; */
 }
 
 .info .item{
@@ -333,6 +340,10 @@ a:focus {
   font-family: var(--font-heading);
 }
 
+.blog-post-comments {
+  display: flex;
+}
+
 .tags {
   display: block;
 }
@@ -358,7 +369,16 @@ a:focus {
 }
 
 .blog-post-nav ul {
+  display: block;
   margin: var(--spacing-0);
+  font-size: var(--fontSize-0);
+}
+
+.blog-post-nav .nav-prev {
+  text-align: left;
+}
+.blog-post-nav .nav-next {
+  text-align: right;
 }
 
 .gatsby-highlight {

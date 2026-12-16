@@ -33,7 +33,7 @@ const Bio = () => {
         className="bio-avatar"
         layout="fixed"
         formats={["auto", "webp", "avif"]}
-        src="../images/img-nobg.png"
+        src="../images/profile.jpg"
         width={100}
         height={100}
         quality={100}
@@ -41,7 +41,7 @@ const Bio = () => {
       />
       {author?.name && (
         <p>
-          My name is <strong>{author.name}</strong>. {author?.summary || null}
+          My name is  <strong>{author.name}</strong>. {author?.summary || null}
         </p>
       )}
     </div>

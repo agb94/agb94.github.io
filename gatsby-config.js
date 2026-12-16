@@ -2,17 +2,18 @@ const { NONAME } = require("dns")
 
 module.exports = {
   siteMetadata: {
-    title: `Gabin An 🪴`,
+    title: `GABIN AN`,
     author: {
-      name: `Gabin An`,
-      summary: `I'm a fourth-year PhD student at COINSE Lab, KAIST. I like building new things, reading, riding a roadbike, and raising plants 🌱.`,
-      email: `hi.gabin@gmail.com`,
+      name: `Gabin An (안가빈)`,
+      summary: `I’m an Assistant Professor in the Department of Computer Science & Engineering at Korea University, where I lead the Software Engineering Laboratory for next-gEN Ecosystems (SELENE).`,
+      email: `gabin.an@outlook.com`,
       github: `agb94`,
-      website: `https://coinse.github.io/members/gabin`,
+      website: `https://ku-selene.github.io`,
       cv: `cv.pdf`,
-      cvdate: `Jul 8th, 2023`,
+      cvdate: `Nov 20, 2025`,
     },
-    description: `Gabin's (virtual) home`,
+    announcement: `We are currently hiring highly motivated research assistants who are excited about software testing/debugging, log analysis, and the intersection of large language models (LLMs) with software development. If you’re interested, please reach out to me at 📧 gabin_an@korea.ac.kr (my work email!)`,
+    description: `About Gabin`,
     siteUrl: `https://agb94.github.io/`,
     social: {
       instagram: `hi.gabin`,
