@@ -44,14 +44,14 @@
   ],
   "license": "0BSD",
   "engines": {
-    "node": "18.x"
+    "node": "24.x"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/gatsbyjs/gatsby-starter-blog.git"
   },
   "scripts": {
-    "check-node": "node -e \"const major = Number(process.versions.node.split('.')[0]); if (major !== 18) { console.error('This Gatsby 4 site must be built with Node 18.x. Current Node: ' + process.version); process.exit(1); }\"",
+    "check-node": "node -e \"const major = Number(process.versions.node.split('.')[0]); if (major !== 24) { console.error('This Gatsby 4 site must be built with Node 24.x. Current Node: ' + process.version); process.exit(1); }\"",
     "prebuild": "npm run check-node",
     "predeploy": "npm run check-node",
     "build": "gatsby build",
